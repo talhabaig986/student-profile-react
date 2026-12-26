@@ -8,10 +8,10 @@ function StudentDetails() {
       </svg>
 
       <h2 style={{ color: "#2563eb", fontSize: "17px", margin: "12px 0 8px" }}>Student Details</h2>
-      <p style={{ margin: "6px 0", color: "#334155" }}><b>Name:</b> Ali Khan</p>
-      <p style={{ margin: "6px 0", color: "#334155" }}><b>Roll No:</b> 101</p>
-      <p style={{ margin: "6px 0", color: "#334155" }}><b>Age:</b> 20</p>
-      <p style={{ margin: "6px 0", color: "#334155" }}><b>Email:</b> ali22@gmail.com</p>
+      <p style={{ margin: "6px 0", color: "#334155" }}><b>Name:</b> Hamza Ahmed</p>
+      <p style={{ margin: "6px 0", color: "#334155" }}><b>Roll No:</b> 90663</p>
+      <p style={{ margin: "6px 0", color: "#334155" }}><b>Age:</b> 17</p>
+      <p style={{ margin: "6px 0", color: "#334155" }}><b>Email:</b> hamza22@gmail.com</p>
     </div>
   );
 }
